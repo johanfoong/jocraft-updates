@@ -1,11 +1,11 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "notes": "Initial release of JoCraft Studio.",
   "pub_date": "2026-11-24T16:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdldRY1VIWmY4VmpkYXk3V2pWM0I3Mys3NFZOUHhrdFAvU2dqNU9mRCtlSno5bExwNUk0WFJxNldPSE1oVUExL3U0OTZsUldtV21zWmNDWnNYdk1IcStkeDhhZ0dOdGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY4MTMwCWZpbGU6Sm9DcmFmdF8xLjEuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjgKT3pGYTlzL1B5cVpWU0Fib3RRaW12Rnh1NE9ZVTFaVm8wcjJNNWo3RHpQeUFCNXFpcE0zWmQrWGlhTFhlQjhSRHlvNmF2ZVBMa3dmbThmaDNlczR6Q1E9PQo=",
-      "url": "https://github.com/johanfoong/jocraft-updates/releases/download/v1.1.8/JoCraft_1.1.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdldRY1VIWmY4Vm0yQWNQMjNrMnh6OEIxNDc4VTFrMEZaY0JPdzFENWhZK1krUUZqbTFPZVBQR2R6UFk4L3ZVcURFY1E0dHliU2wyTVRGenZwaFIyZDgyTkczMFRzcGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM0ODA0CWZpbGU6Sm9DcmFmdF8xLjEuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjkKcmRnaHhqOFJMSStOcnJCbytjODJoTXloelVHRHQyS1dIY1Fsc0VERTVpcDZTalJYZkcvcW1TM1FvZnJJVGZnb0VLYTJibTgycEE5d3FFMzE2NEVmRHc9PQo=",
+      "url": "https://github.com/johanfoong/jocraft-updates/releases/download/v1.1.9/JoCraft_1.1.9_x64-setup.exe"
     }
   }
 }
